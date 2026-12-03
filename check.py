@@ -19,14 +19,16 @@ CHECKS = {
         "<h2>Google Drive</h2>", "File contents are not read",
         "Google APIs (Gmail and Google Drive)", "cannot change, move or delete",
         "mailto:hello@eepis.ai",
+        "for that business only. Nothing is shared\nbetween businesses",
     ],
     "terms.html": ["EEPIS Inc is not\nliable", "mailto:hello@eepis.ai"],
-    "index.html": ["construction contractors", "read-only", "mailto:hello@eepis.ai",
-                   "We build and run <strong>TD Contractor</strong>"],
-    "security.html": ["mailto:security-team@eepis.ai", "read-only"],
+    "index.html": ["learns how your business works", "read-only", "mailto:hello@eepis.ai",
+                   "<strong>TD Contractor</strong>"],
+    "security.html": ["mailto:security-team@eepis.ai", "read-only",
+                      "never shared between\n    businesses"],
 }
 NEVER = ["thethomasdaniele", "{{CONTACT}}", "deleted within 14 days", "personal spending",
-         "TD Contractor is not liable"]
+         "TD Contractor is not liable", "small business"]
 
 bad = [f"{p}: missing {s!r}" for p, need in CHECKS.items() for s in need if s not in PAGES[p]]
 bad += [f"{p}: must not say {s!r}" for p, text in PAGES.items() for s in NEVER if s in text]
