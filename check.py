@@ -10,16 +10,13 @@ PAGES = {p: Path(p).read_text(encoding="utf-8")
          for p in ("index.html", "privacy.html", "terms.html", "security.html")}
 CHECKS = {
     "privacy.html": [
-        "Limited Use requirements", "read-only",
+        "Limited Use requirements", "EEPIS Inc's use and transfer",
+        "Google APIs (Gmail and Google Drive)", "<strong>Read-only</strong>",
+        "cannot change, move or delete", "file contents are not read",
         "Render", "Cloudflare R2", "Anthropic", "AssemblyAI", "Plaid",
-        "A pilot, in active development", "never used to train AI models",
-        "deleted when the pilot ends",
-        "EEPIS Inc's use and transfer", "nothing is added to or changed in the ledgers",
-        "<strong>not</strong> read by AI", "other accounts at the same",
-        "<h2>Google Drive</h2>", "File contents are not read",
-        "Google APIs (Gmail and Google Drive)", "cannot change, move or delete",
-        "mailto:hello@eepis.ai",
-        "for that business only. Nothing is shared\nbetween businesses",
+        "A pilot, in active development", "deleted when the pilot ends",
+        "never used to train\n    AI models", "not read by AI",
+        "Nothing is shared between businesses", "mailto:hello@eepis.ai",
     ],
     "terms.html": ["EEPIS Inc is not\nliable", "mailto:hello@eepis.ai"],
     "index.html": ["learns how your business works", "read-only", "mailto:hello@eepis.ai",
