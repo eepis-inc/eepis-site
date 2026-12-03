@@ -21,7 +21,8 @@ CHECKS = {
         "mailto:hello@eepis.ai",
     ],
     "terms.html": ["EEPIS Inc is not\nliable", "mailto:hello@eepis.ai"],
-    "index.html": ["construction contractors", "read-only", "mailto:hello@eepis.ai"],
+    "index.html": ["construction contractors", "read-only", "mailto:hello@eepis.ai",
+                   "We build and run <strong>TD Contractor</strong>"],
     "security.html": ["mailto:security-team@eepis.ai", "read-only"],
 }
 NEVER = ["thethomasdaniele", "{{CONTACT}}", "deleted within 14 days", "personal spending",
