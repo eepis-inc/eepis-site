@@ -38,26 +38,26 @@ between businesses or used to train AI models.</p>
 
 <h2>What the app holds</h2>
 <ul>
-  <li><strong>Profiles</strong> &mdash; a name chosen in the app, used to record
+  <li><strong>Profiles</strong>: a name chosen in the app, used to record
     who added or changed something.</li>
-  <li><strong>Sign-in</strong> &mdash; people sign in with their Google account
+  <li><strong>Sign-in</strong>: people sign in with their Google account
     or Apple ID. The app keeps the account's email address and an identifier
     for it, whether an owner has approved it and with what role, and which
-    profile it belongs to &mdash; so that only people the owners approve can use
+    profile it belongs to, so that only people the owners approve can use
     the app. The app never sees or stores a Google or Apple password.</li>
-  <li><strong>Documents</strong> &mdash; scans, photos, PDFs and other files
+  <li><strong>Documents</strong>: scans, photos, PDFs and other files
     added to a project, and any text typed alongside them.</li>
-  <li><strong>Recordings</strong> &mdash; audio recorded in the app, and the
+  <li><strong>Recordings</strong>: audio recorded in the app, and the
     written transcripts made from them.</li>
-  <li><strong>Notes</strong> &mdash; notes typed or spoken in the app.</li>
-  <li><strong>Figures</strong> &mdash; costs, quotes, charges and payments read
+  <li><strong>Notes</strong>: notes typed or spoken in the app.</li>
+  <li><strong>Figures</strong>: costs, quotes, charges and payments read
     out of the above, each linked back to where it came from.</li>
-  <li><strong>Email, when a Gmail account is connected</strong> &mdash; see
+  <li><strong>Email, when a Gmail account is connected</strong>: see
     below.</li>
   <li><strong>Bank transactions, when the business's bank account is
-    connected</strong> &mdash; see below.</li>
+    connected</strong>: see below.</li>
   <li><strong>Google Drive folder and file names, when the business's Drive is
-    connected</strong> &mdash; see below.</li>
+    connected</strong>: see below.</li>
 </ul>
 
 <h2>Gmail</h2>
@@ -65,8 +65,8 @@ between businesses or used to train AI models.</p>
 <strong>read-only</strong> access and cannot send, change or delete email.</p>
 <ul>
   <li>It is used <strong>only</strong> to find emails about the business's
-    projects &mdash; proposals, quotes, invoices, change orders and similar
-    &mdash; and to keep them with the project they belong to.</li>
+    projects (proposals, quotes, invoices, change orders and similar)
+    and to keep them with the project they belong to.</li>
   <li><strong>Imported email.</strong> The app imports the business's emails
     and keeps a copy of each: its text, sender, recipients, subject and date,
     and its attachments. It reads them to work out whether an email concerns a
@@ -82,22 +82,22 @@ between businesses or used to train AI models.</p>
     access is removed in Google, nothing further is read. Imported emails and
     their attachments are <strong>kept</strong>, because they are part of the
     business's project records; temporary copies from browsing are deleted.
-    Imported email is deleted on request &mdash; see the contact below.</li>
+    Imported email is deleted on request; see the contact below.</li>
   <li>Imported emails and attachments are handled like any other document in
     the app, which includes being read by the service providers listed below
-    &mdash; to sort them by project and to find their figures &mdash; solely to
+    to sort them by project and to find their figures, solely to
     provide those features.</li>
   <li><strong>Sorting in a secure workspace.</strong> To set up the
     sorting of emails by project, a copy of the imported emails for a limited
-    period, or for one project &mdash; their text and attachments, except those
-    Gmail itself files under Promotions, Social or Forums, or as spam or trash
-    &mdash; may be downloaded, each time with the business's agreement, to an isolated, encrypted workspace
+    period, or for one project (their text and attachments, except those
+    Gmail itself files under Promotions, Social or Forums, or as spam or trash)
+    may be downloaded, each time with the business's agreement, to an isolated, encrypted workspace
     controlled by EEPIS Inc. There, Anthropic's AI reads them
     through Anthropic's API, under its commercial terms, to group them by
-    project and to record each project's figures &mdash; amounts, document
+    project and to record each project's figures: amounts, document
     numbers and the words each was read from. The workspace can reach only
-    Anthropic. The resulting groupings and figures are kept in the app
-    &mdash; with the AI's notes on how it read them (which documents it looked
+    Anthropic. The resulting groupings and figures are kept in the app,
+    with the AI's notes on how it read them (which documents it looked
     at and what they held, and what it corrected and why) and the code it
     wrote to do so.</li>
   <li><strong>A pilot, in active development.</strong> This sorting is a
@@ -120,8 +120,8 @@ between businesses or used to train AI models.</p>
     imported is kept, as above.</li>
 </ul>
 <h2>Google Drive</h2>
-<p>An owner may connect the business's Google Drive &mdash; the same Google
-account as its mailbox &mdash; so that its proposals, estimates and change
+<p>An owner may connect the business's Google Drive (the same Google
+account as its mailbox) so that its proposals, estimates and change
 orders are kept with the right projects instead of in two places. The app asks
 Google for <strong>read-only</strong> access and cannot change, move or delete
 anything in the Drive.</p>
@@ -157,7 +157,7 @@ shown to the owners; nothing is added to or changed in the ledgers.</p>
 <ul>
   <li><strong>What the app receives.</strong> For the accounts the owner
     chooses: the account's name and type and the last digits of its number, and
-    its posted transactions &mdash; date, amount, description, merchant, check
+    its posted transactions: date, amount, description, merchant, check
     number where the bank gives one, and how it was paid (check, online, card,
     deposit). The app does <strong>not</strong> receive the bank login, full
     account numbers or check images.</li>
@@ -192,19 +192,19 @@ shown to the owners; nothing is added to or changed in the ledgers.</p>
 <h2>Where it goes</h2>
 <p>The app uses these service providers, each only for the job described:</p>
 <ul>
-  <li><strong>Render</strong> &mdash; runs the app's server and holds its
+  <li><strong>Render</strong>: runs the app's server and holds its
     records.</li>
-  <li><strong>Cloudflare R2</strong> &mdash; stores files: documents, page
+  <li><strong>Cloudflare R2</strong>: stores files: documents, page
     images, recordings, transcripts and imported emails.</li>
-  <li><strong>Google Firebase</strong> &mdash; signs people in with their Google
+  <li><strong>Google Firebase</strong>: signs people in with their Google
     account or Apple ID.</li>
-  <li><strong>Plaid</strong> &mdash; connects the business's bank account and
+  <li><strong>Plaid</strong>: connects the business's bank account and
     supplies its transactions.</li>
-  <li><strong>Anthropic</strong> &mdash; reads documents, notes, transcripts,
+  <li><strong>Anthropic</strong>: reads documents, notes, transcripts,
     and imported emails, to sort them by project and find the
     figures in them. Anthropic does not use data sent through its
     API to train its models.</li>
-  <li><strong>AssemblyAI</strong> &mdash; turns recordings into transcripts. The
+  <li><strong>AssemblyAI</strong>: turns recordings into transcripts. The
     app has opted out of AssemblyAI using its data for model training, and
     deletes each transcript from AssemblyAI as soon as the app has saved its own
     copy.</li>
@@ -213,7 +213,7 @@ shown to the owners; nothing is added to or changed in the ledgers.</p>
 sold or used for advertising.</p>
 
 <h2>How long it is kept</h2>
-<p>Records &mdash; including imported emails &mdash; are kept for as long as
+<p>Records, including imported emails, are kept for as long as
 the business uses the app, because they are its project records, and are not
 deleted when a mailbox is disconnected. Copies kept in the pilot's workspace,
 and the AI's working records, are kept until the pilot ends, as described under
