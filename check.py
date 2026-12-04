@@ -12,7 +12,8 @@ CHECKS = {
     "privacy.html": [
         "Limited Use requirements", "EEPIS Inc's use and transfer",
         "Google APIs (Gmail and Google Drive)", "<strong>Read-only</strong>",
-        "cannot change, move or delete", "file contents are not read",
+        "change, move or delete them", "file contents are not read",
+        "can change only documents it created",
         "read by Anthropic's AI", "Plaid End User",
         "A pilot, in active development", "deleted when the pilot ends",
         "never used to train\n    AI models", "not read by AI",
