@@ -23,7 +23,8 @@ CHECKS = {
     "index.html": ["learns how your business works", "read-only", "mailto:hello@eepis.ai",
                    "<strong>TD Contractor</strong>"],
     "security.html": ["mailto:security-team@eepis.ai", "read-only",
-                      "never shared between\n    businesses"],
+                      "never shared between\n    businesses", "Face ID",
+                      "The service itself\n    refuses them", "within 3 days"],
 }
 NEVER = ["thethomasdaniele", "{{CONTACT}}", "deleted within 14 days", "personal spending",
          "TD Contractor is not liable", "small business"]
